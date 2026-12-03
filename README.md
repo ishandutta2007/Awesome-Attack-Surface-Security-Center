@@ -144,12 +144,13 @@ A curated list of the best open-source attack surface management (EASM / CAASM) 
 
 ## SaaS / Hosted Platforms
 
+### eSector Overview & Market Dynamics
 
+The global Attack Surface Management (ASM) market is estimated at **$1.03 billion to $2.29 billion** in 2025–2026 (growing at >27% CAGR). The sector is **currently fragmented but rapidly consolidating**—a wave of specialized pure-play EASM/CAASM startups is increasingly being absorbed by major cybersecurity platform incumbents (such as CrowdStrike, Palo Alto Networks, Tenable, and Google/Wiz) as enterprises shift toward unified exposure management suites.
 
-* [Cloudflare Security Center](https://cloudflare.com) - Integrated attack surface management and security insights dashboard identifying exposed infrastructure, shadow IT, SSL/TLS risks, and vulnerable DNS records.
-
-* [Wiz](https://wiz.io) - Cloud-Native Application Protection Platform (CNAPP) providing agentless cloud attack surface visibility, toxic-combination attack-path analysis, CSPM, and CWPP.
-
-* [CrowdStrike Falcon Surface & Falcon Exposure Management](https://crowdstrike.com) - AI-native external attack surface management (EASM) and XDR platform continuously discovering internet-facing assets, exposures, and endpoint risks.
-
-* [UpGuard (BreachSight & VendorRisk)](https://upguard.com) - Attack surface management and third-party vendor risk platform providing continuous external security ratings, data leak detection, and posture monitoring.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [CrowdStrike Falcon Surface & Falcon Exposure Management](https://crowdstrike.com) | AI-native external attack surface management (EASM) and XDR platform continuously discovering internet-facing assets, exposures, and endpoint risks. | Base Falcon endpoint packages start at **$59.99/device/year** (Falcon Go); Falcon Exposure Management is sold as an enterprise module add-on. | **15-day free trial** (no credit card required) with access to Falcon platform evaluation capabilities. | **~$4.81B** annual revenue (>$5.25B ARR; ~$210B–$225B market cap) |
+| [Cloudflare Security Center](https://cloudflare.com) | Integrated attack surface management and security insights dashboard identifying exposed infrastructure, shadow IT, SSL/TLS risks, and vulnerable DNS records. | **$0/month** (included across all Cloudflare plans, including Free; paid Cloudflare Pro starts at **$20/month**). | **Free-forever plan**: automated posture scans every **7 days**, **5,000 public URL scans/month** (50-scan history, 1 req/10s), **100 Threat Intel API calls/month**, and **1 RSS threat signal feed** (30-day retention). | **~$2.17B** FY2025 revenue (~$3B ARR) |
+| [Wiz](https://wiz.io) | Cloud-Native Application Protection Platform (CNAPP) providing agentless cloud attack surface visibility, toxic-combination attack-path analysis, CSPM, and CWPP. | Starts at **~$24,000–$25,000/year** (baseline contract for ~100 cloud workloads). | **14-day free trial / PoC** (sales-assisted) with agentless API connection to evaluate cloud security graph and risk posture. | **>$1B** ARR (**$32B** acquisition valuation by Google) |
+| [UpGuard (BreachSight & VendorRisk)](https://upguard.com) | Attack surface management and third-party vendor risk platform providing continuous external security ratings, data leak detection, and posture monitoring. | Breach Risk (formerly BreachSight) Standard starts at **$1,667/month** ($19,999/year); smaller self-serve tiers start around **$250/month**. | **14-day free trial** (no credit card required) for paid attack surface monitoring and risk assessment features. | **~$20M–$65M** est. annual revenue (**>$400M** private valuation) |
